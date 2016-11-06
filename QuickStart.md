@@ -26,7 +26,7 @@
     ```
 and `getFieldDefinitions` method for returning _propertyName-fieldDefinition_ map for your object:
     ```javascript
-    protected getFieldDefinitions(): DorfPropertiesToDefinitionsMap<ExampleModel> {
+    protected getFieldDefinitions(): PropertiesToDorfDefinitionsMap<ExampleModel> {
         return {
             "name": this.model.nameDefinition
         }
