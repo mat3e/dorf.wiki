@@ -1,2 +1,0 @@
-1. [Simple Plunk](https://plnkr.co/edit/5I5eKSuxcWnWbYjKQeTF?p=preview) - example with 1 Domain Object and standard details component. Works for both creating and editing. Basic techniques shown there.
-2. [Read-only form](https://plnkr.co/edit/a6Z4pb?p=preview) - example shows how to use config in the `DetailsComponent`. It is possible to make a form read-only by setting proper options. **TODO:** bug with Date (known JS problem).
