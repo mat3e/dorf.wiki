@@ -6,4 +6,7 @@
 * _FieldDefinition_ - object which specifies e.g. label and validator for the form field. _FieldDefinition_ is provided by a dev and converted later to _FieldMetadata_.
 * _Mapper_ - `DorfMapper` which converts `PropertiesToDorfDefinitionsMap` from a concrete _Domain Object_ into the array of _FieldMatadata_ objects, which are the future form.
 
-**Definition** _<-mapper->_ **Metadata** _<->_ **Field (Component)** _⇛_ **DORF**
+
+### DORF
+
+**Definition** _<-mapper->_ **Metadata** _<->_ **Field** _<->_ **AbstractDetailsComponent**
