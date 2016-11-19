@@ -1,4 +1,4 @@
-### Library Keywords
+## Library Keywords
 * _Domain Object_ - basically every object for which we want to create a form. Usually forms are created for the _main_ objects for the application pieces. And those pieces are often called _domains_.
 * _Reactive Form_ - [Dynamic or Model-driven Form](https://angular.io/docs/ts/latest/cookbook/dynamic-form.html).
 * _FieldComponent_ - DORF representation of a form field. E.g. `DorfSelectComponent`, `DorfInputComponent`. Built from _FieldMetadata_.
@@ -7,6 +7,6 @@
 * _Mapper_ - `DorfMapper` which converts `PropertiesToDorfDefinitionsMap` from a concrete _Domain Object_ into the array of _FieldMatadata_ objects, which are the future form.
 
 
-### DORF
+## DORF
 
 **Definition** _<-mapper->_ **Metadata** _<->_ **Field** _<->_ **AbstractDetailsComponent**
