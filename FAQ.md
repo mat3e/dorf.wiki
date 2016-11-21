@@ -1,9 +1,12 @@
+## Why `DorfMapper` is not `@Injectable()` service?
+The aim of the library was to minimize the development effort and make as many things as possible behind the scenes. `Mapper` is created by default, inside `AbstractDorfDetailsComponent`. This class is not a real component, so DI mechanism would not work. Then all the subclasses of `AbstractDorfDetailsComponent` (in theory there should be one for each _Domain Object_) would have to include `DorfMapper` as a parameter and pass it to parent's constructor.
+
 ## How to deal with form HTML?
-Example form HTML is defined in the library. It bases on OoTB directives, like `dorf-input`, `dorf-select` and `dorf-radio`. The name of its file is `dorf-details.view.html`. Easiest things to do:
+Example form HTML is defined in the library. It bases on OoTB directives, like `dorf-input`, `dorf-select` and `dorf-radio`. The name of the file is `dorf-details.view.html`. Easiest things to do:
 
 * Using a copy of the file content (as shown in the online examples).
 * Referencing this file in the components (`templateUrl: "../../node_modules/dorf/src/dorf-details.view.html"`).
-* Writing npm script for copying the file into a different directory and then the usage of the shorter url (as shown in the repository examples).
+* Writing npm script for copying the file into a different directory and then the usage of this copy (as shown in the repository examples).
 
     ```json
     "scripts": {
