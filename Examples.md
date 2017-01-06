@@ -3,5 +3,5 @@
  * extensions - modifications of the library and extraordinary functions from it
  * _definition-extras_ - shows how to take advantage of the `extras` property from the `field definition`; properties defined there are available directly on `field metadata`. Example shows how to introduce fields ordering (`mapper` modification) and a placeholder (custom input field)
  * _different-definition_ - simulates `field definition` got from e.g. a backend service. `Mapper` is extended for supporting _mapping_ from this new definition to `field metadata`
- * _new-field_ - shows how it is possible to add a new field taking advantage from _DORF_ mechanisms
+ * _new-field_ - shows how it is possible to add a new field using existing _DORF_ mechanisms
 1. [Online examples](https://plnkr.co/users/mat3e) - some examples from the repository converted to plunks.
