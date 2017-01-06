@@ -1,6 +1,6 @@
 1. First source of the examples is the code repository itself. There is an _examples_ directory from where each example can be started by `npm start` command after having all the dependencies. You can execute `npm run build-all` in the main directory in order to override _dorf_ version in the examples with your current working copy. What is shown there:
  * simple - basic usage of _dorf_ library; fields use css classes from the _pure css_ library, form is for creating and updating and the _Name_ field updates model immediately
- * extensions - modifications of the library and extraordinary functions from it; 
+ * extensions - modifications of the library and extraordinary functions from it
  * _definition-extras_ - shows how to take advantage of the `extras` property from the `field definition`; properties defined there are available directly on `field metadata`. Example shows how to introduce fields ordering (`mapper` modification) and label (custom input field)
  * _different-definition_ - simulates `field definition` got from e.g. a backend service. `Mapper` is extended for supporting _mapping_ from this new definition to `field metadata`
  * _new-field_ - shows how it is possible to add a new field taking advantage from _DORF_ mechanisms
