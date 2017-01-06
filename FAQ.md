@@ -4,7 +4,7 @@ _Domain Object Reactive Forms_ provides a consistent way of handling dynamic for
 ## Why `DorfMapper` is not an `@Injectable()` service?
 The aim of the library was to minimize the development effort and make as many things as possible behind the scenes. `Mapper` is created by default, inside `AbstractDorfDetailsComponent`. This class is not a real component, so DI mechanism would not work. Then all the subclasses of `AbstractDorfDetailsComponent` (in theory there should be one for each _Domain Object_) would have to include `DorfMapper` as a parameter and pass it to parent's constructor.
 
-## How to deal with form HTML?
+## How to provide HTML for `AbstractDorfDetailsComponent`?
 Example form HTML is defined in the library. It bases on OoTB directives, like `dorf-input`, `dorf-select` and `dorf-radio`. The name of the file is `dorf-details.view.html`. Easiest things to do:
 
 * Using a copy of the file content (as shown in the online examples).
