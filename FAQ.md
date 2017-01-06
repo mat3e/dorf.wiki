@@ -1,3 +1,6 @@
+## What are the biggest advantages of this lib?
+_Domain Object Reactive Forms_ provides a consistent way of handling dynamic forms. Each field is a separate component, with HTML template and `field metadata` as an input parameter. There is no need for defining `metadata`. It is enough to provide `field definition`. Then the extension of `AbstractDorfDetailsComponent` is basically all you need for having a fully functional _reactive form_.
+
 ## Why `DorfMapper` is not `@Injectable()` service?
 The aim of the library was to minimize the development effort and make as many things as possible behind the scenes. `Mapper` is created by default, inside `AbstractDorfDetailsComponent`. This class is not a real component, so DI mechanism would not work. Then all the subclasses of `AbstractDorfDetailsComponent` (in theory there should be one for each _Domain Object_) would have to include `DorfMapper` as a parameter and pass it to parent's constructor.
 
