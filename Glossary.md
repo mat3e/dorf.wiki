@@ -4,7 +4,7 @@
 * _FieldComponent_ - DORF representation of a form field. E.g. `DorfSelectComponent`, `DorfInputComponent`. Built from _FieldMetadata_.
 * _FieldMetadata_ - object which is used by _FieldComponent_. It also exposes [FormControl](https://angular.io/docs/ts/latest/api/forms/index/FormControl-class.html).
 * _FieldDefinition_ - object which specifies e.g. label and validator for the form field. _FieldDefinition_ is provided by a dev and converted later to _FieldMetadata_.
-* _Mapper_ - `DorfMapper` which converts `PropertiesToDorfDefinitionsMap` from a concrete _Domain Object_ into the array of _FieldMatadata_ objects, which are the future form.
+* _Mapper_ - `DorfMapper` which converts `PropertiesToDorfDefinitionsMap` from a concrete _Domain Object_ into the array of _FieldMatadata_ objects, which are the future reactive form.
 
 
 ## DORF
