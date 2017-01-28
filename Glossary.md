@@ -9,4 +9,4 @@
 
 ## DORF
 
-**Definition** _<-mapper->_ **Metadata** _<->_ **Field** _<->_ **AbstractDetailsComponent**
+**Definition** _<-mapper->_ **Metadata** _<->_ **Field** _<->_ **Form**
