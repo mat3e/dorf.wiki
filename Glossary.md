@@ -7,6 +7,10 @@
 * _Mapper_ - `DorfMapper` which converts `PropertiesToDorfDefinitionsMap` from a concrete _Domain Object_ into the array of _FieldMatadata_ objects, which are the future reactive form.
 
 
+## API Documentation
+[Generated documentation](https://mat3e.github.io/dorf/api/)
+
+
 ## DORF
 
 **Definition** _<-mapper->_ **Metadata** _<->_ **Field** _<->_ **Form**
