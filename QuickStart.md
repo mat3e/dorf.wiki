@@ -359,14 +359,16 @@ export class AppComponent {
 
 And its HTML:
 ```html
-<h1>
-  {{title}}
-</h1>
+<main class="container">
+  <h1>
+    {{title}}
+  </h1>
 
-<app-user-form [user]="user"></app-user-form>
+  <app-user-form [user]="user"></app-user-form>
 
-<!-- the evidence that the user has changed -->
-<hr> Basic {{user.basicAuth}}
+  <!-- the evidence that the user has changed -->
+  <hr> Basic {{user.basicAuth}}
+</main>
 ```
 
 ### Recap
