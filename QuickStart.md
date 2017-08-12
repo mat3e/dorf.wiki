@@ -1,4 +1,4 @@
-# QuickStart - part I
+# QuickStart tutorial
 DORF (Domain Object Reactive Forms) is a library for Angular, which speeds up the creation of _Dynamic Forms_. 
 
 ## Introduction
@@ -372,17 +372,60 @@ And its HTML:
 ```
 
 ### Recap
-First version is ready. It can be run with `npm start` command and verified on _localhost:4200_. Things to be improved in the second part of the tutorial:
+First version is ready. It can be run with `npm start` command and verified on _localhost:4200_. And here, there is an online version: [http://embed.plnkr.co/TV4H5K/](http://embed.plnkr.co/TV4H5K/). On the other hand, there are a couple of things, which can be disturbing:
 1. There are no indicators on the required fields; in our case all the fields are required, but anyway...
 1. There are 2 buttons visible and just the first one is doing something
 1. First button is `'Save'` instead of `'Submit'`
 1. `update` function is not the perfect way of acting with DORF Object
 
+### Required fields
+Putting a characteristic red star after the label of the required field is really trivial in DORF. All you need is `requiredWithStar` set to `true` somewhere inside `DorfModule.forRoot` method in `app.module`.
+
+### Styling buttons
+Currently we are having 2 buttons and one of them is not needed. Also, they are ugly. The solution for this - once again - is a modification of `DorfModule.forRoot` method. The end result can look like this:
+```typescript
+DorfModule.forRoot({
+  css: {
+    section: 'row',
+    wrapper: 'form-group col-12 row',
+    label: 'col-2 col-form-label',
+    fieldGeneralization: 'col-10',
+    htmlField: 'form-control',
+    buttons: {
+      save: 'btn btn-primary',
+      reset: 'hidden-xs-up'
+    }
+  },
+  dorfFields: [{
+    tag: DorfField.CHECKBOX,
+    css: {
+      wrapper: 'checkbox col-12 row',
+      htmlField: 'checkbox'
+    }
+  }],
+  requiredWithStar: true
+})
+```
+
+Styles are taken directly from Bootstrap.
+
+### Changing the buttons
+Time for something harder. In the current version of DORF, there are no mechanisms for customizing button text. But we can still achieve our goal by:
+1. Overriding DORF component(s)
+1. Talking with DORF in a different way
+
+Let’s take a look at the first option.
+
+#### Overriding DORF components
+DORF is written in a modular way. Dependencies are presented below:
+![DORF modules](https://mat3e.github.io/dorf/tutorial/dorfmodules.PNG)
+
+_[Work in progress tutorial. To be continued...]_
+
 ## The future
 DORF is still under the development, but its code already allows for handling plenty of use cases and scenarios, which are not yet presented in tutorials.
 
 ### Planned tutorials
- * DORF QuickStart - part II
  * Advanced options and overriding DORF components
  * Nested objects and a column layout
  * Adding custom fields
